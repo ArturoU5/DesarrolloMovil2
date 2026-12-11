@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ilustración original de RefreshPro: lavadora, burbujas y canasta con ropa doblada (vector). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="190dp"
+    android:viewportWidth="360"
+    android:viewportHeight="190">
+
+    <!-- Fondo -->
+    <path android:fillColor="#E8F2FF" android:pathData="M0,0 h360 v190 h-360 z" />
+    <path android:fillColor="#D6E8FF" android:pathData="M250,40 a50,50 0 1 0 100,0 a50,50 0 1 0 -100,0 z" />
+    <path android:fillColor="#D6E8FF" android:pathData="M0,150 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0 z" />
+    <path android:fillColor="#DFF5F2" android:pathData="M300,150 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 z" />
+
+    <!-- Piso -->
+    <path android:fillColor="#BBDEFB" android:pathData="M20,172 h320 v5 h-320 z" />
+
+    <!-- Lavadora: cuerpo -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M64,28 h82 a14,14 0 0 1 14,14 v116 a14,14 0 0 1 -14,14 h-82 a14,14 0 0 1 -14,-14 v-116 a14,14 0 0 1 14,-14 z" />
+    <!-- Panel superior -->
+    <path android:fillColor="#D6E4F5"
+        android:pathData="M64,28 h82 a14,14 0 0 1 14,14 v16 h-110 v-16 a14,14 0 0 1 14,-14 z" />
+    <path android:fillColor="#1565C0" android:pathData="M65,43 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0 z" />
+    <path android:fillColor="#00ACC1" android:pathData="M81,43 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0 z" />
+    <path android:fillColor="#1565C0" android:pathData="M118,37 h32 v12 h-32 z" />
+    <path android:fillColor="#80DEEA" android:pathData="M122,41 h10 v4 h-10 z" />
+
+    <!-- Puerta -->
+    <path android:fillColor="#CFD8DC" android:pathData="M65,115 a40,40 0 1 0 80,0 a40,40 0 1 0 -80,0 z" />
+    <path android:fillColor="#90CAF9" android:pathData="M71,115 a34,34 0 1 0 68,0 a34,34 0 1 0 -68,0 z" />
+    <path android:fillColor="#E3F2FD" android:pathData="M75,115 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0 z" />
+    <!-- Agua con ola -->
+    <path android:fillColor="#42A5F5"
+        android:pathData="M75,115 q7.5,-8 15,0 t15,0 t15,0 t15,0 a30,30 0 0 1 -60,0 z" />
+    <!-- Ropa girando dentro -->
+    <path android:fillColor="#EF5350" android:pathData="M92,122 h14 v8 h-14 z" />
+    <path android:fillColor="#FFCA28" android:pathData="M108,126 h12 v7 h-12 z" />
+    <!-- Brillo del vidrio -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"
+        android:pathData="M84,98 q6,-10 18,-12 l1,4 q-10,2 -15,10 z" />
+
+    <!-- Burbujas -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90CAF9" android:strokeWidth="1.5"
+        android:pathData="M162,40 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0 z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90CAF9" android:strokeWidth="1.5"
+        android:pathData="M180,62 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0 z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90CAF9" android:strokeWidth="1.5"
+        android:pathData="M168,82 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0 z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90CAF9" android:strokeWidth="1.5"
+        android:pathData="M28,70 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0 z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90CAF9" android:strokeWidth="1.5"
+        android:pathData="M34,96 a3.5,3.5 0 1 0 7,0 a3.5,3.5 0 1 0 -7,0 z" />
+
+    <!-- Ropa doblada -->
+    <path android:fillColor="#7E57C2"
+        android:pathData="M226,60 h48 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-48 a4,4 0 0 1 -4,-4 v-10 a4,4 0 0 1 4,-4 z" />
+    <path android:fillColor="#EF5350"
+        android:pathData="M220,78 h60 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-60 a4,4 0 0 1 -4,-4 v-10 a4,4 0 0 1 4,-4 z" />
+    <path android:fillColor="#26A69A"
+        android:pathData="M216,96 h68 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-68 a4,4 0 0 1 -4,-4 v-10 a4,4 0 0 1 4,-4 z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.35"
+        android:pathData="M232,67 h36 v3 h-36 z M226,85 h48 v3 h-48 z M222,103 h56 v3 h-56 z" />
+
+    <!-- Canasta -->
+    <path android:fillColor="#FB8C00" android:pathData="M196,114 h108 v10 h-108 z" />
+    <path android:fillColor="#FFB74D" android:pathData="M200,124 h100 l-10,48 h-80 z" />
+    <path android:fillColor="#F57C00"
+        android:pathData="M216,124 h4 l-4,48 h-4 z M240,124 h4 v48 h-4 z M256,124 h4 v48 h-4 z M280,124 h4 l4,48 h-4 z" />
+
+    <!-- Destellos de limpieza -->
+    <path android:fillColor="#00ACC1"
+        android:pathData="M312,92 l3,-9 l3,9 l9,3 l-9,3 l-3,9 l-3,-9 l-9,-3 z" />
+    <path android:fillColor="#FFCA28"
+        android:pathData="M200,44 l2,-6 l2,6 l6,2 l-6,2 l-2,6 l-2,-6 l-6,-2 z" />
+</vector>
