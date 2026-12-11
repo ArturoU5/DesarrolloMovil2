@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450561968413",
+    "project_id": "refreshpro-2f6fa",
+    "storage_bucket": "refreshpro-2f6fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450561968413:android:be842d60eb0f2d885439f4",
+        "android_client_info": {
+          "package_name": "com.refreshpro.lavanderia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqytbpAOOWJgKgz775fcoe9AFq3jB4sMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
