@@ -12,6 +12,7 @@ Curso: Desarrollo de Aplicaciones Móviles 2 – IDAT (Evaluación final)
 | Guillermo Arturo Ugaz Montesinos | Desarrollador Android (Kotlin) |
 | Omar Alexander Córdova Pintado | Desarrollador Android (Kotlin) |
 | Angello Andre Ramírez Del Aguila | Desarrollador Android (Kotlin) |
+| Josmel Montoya Paiva | Desarrollador Android (Kotlin) |
 
 ## Funcionalidades
 - **Autenticación** con Firebase Authentication (registro, inicio y cierre de sesión). Acceso restringido: sin sesión, toda pantalla redirige al Login.
