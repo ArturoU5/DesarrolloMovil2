@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function autenticado() { return request.auth != null; }
+    function esAdmin() { return autenticado() && request.auth.token.email == 'admin@refreshpro.com'; }
+
+    // Perfil de cada usuario: usuarios/{uid}. Cada quien solo accede al suyo; el admin a todos.
+    match /usuarios/{uid} {
+      allow read, write: if autenticado() && (request.auth.uid == uid || esAdmin());
+    }
+
+    match /pedidos/{pedidoId} {
+      // Cada cliente solo ve y crea sus pedidos; el administrador ve todo.
+      allow read: if autenticado() && (esAdmin() || resource.data.ownerUid == request.auth.uid);
+      allow create: if autenticado() && (esAdmin() || request.resource.data.ownerUid == request.auth.uid);
+      // Solo el administrador puede cambiar el estado del pedido.
+      allow update: if autenticado() && (esAdmin() ||
+        (resource.data.ownerUid == request.auth.uid
+          && request.resource.data.ownerUid == resource.data.ownerUid
+          && request.resource.data.estadoPedido == resource.data.estadoPedido));
+      allow delete: if autenticado() && (esAdmin() || resource.data.ownerUid == request.auth.uid);
+    }
+  }
+}

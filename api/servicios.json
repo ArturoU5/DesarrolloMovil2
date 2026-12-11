@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lavado por kilo",
+    "descripcion": "Lavado y secado de ropa de uso diario, doblada y embolsada.",
+    "precio": 6.0,
+    "unidad": "por kilo"
+  },
+  {
+    "id": 2,
+    "nombre": "Lavado en seco",
+    "descripcion": "Cuidado especial para trajes, abrigos y prendas delicadas.",
+    "precio": 25.0,
+    "unidad": "por prenda"
+  },
+  {
+    "id": 3,
+    "nombre": "Planchado",
+    "descripcion": "Planchado profesional, listo para colgar o guardar.",
+    "precio": 3.5,
+    "unidad": "por prenda"
+  },
+  {
+    "id": 4,
+    "nombre": "Edredones y cobertores",
+    "descripcion": "Lavado profundo de piezas grandes con secado completo.",
+    "precio": 35.0,
+    "unidad": "por pieza"
+  },
+  {
+    "id": 5,
+    "nombre": "Lavado de zapatillas",
+    "descripcion": "Limpieza, desinfección y secado de zapatillas.",
+    "precio": 20.0,
+    "unidad": "por par"
+  }
+]
